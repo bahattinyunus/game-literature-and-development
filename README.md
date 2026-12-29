@@ -2,9 +2,6 @@
 
 # 📚 OyunKütüphanesi (GameLibrary)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > **"Oyun, sadece bir eğlence aracı değil; strateji, sanat ve bilimin kesiştiği bir simülasyon evrenidir."**
 
 Bu depo; küresel oyun literatürünü sınıflandırmak, yapımların bireysel gelişim üzerindeki nörolojik ve profesyonel etkilerini analiz etmek ve kullanıcıya en uygun "deneyim setini" sunmak amacıyla kurgulanmıştır.
